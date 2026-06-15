@@ -49,9 +49,3 @@ En Android Studio: Build → Generate Signed APK / Bundle.
 - Checkbox "Permitir negativos" controla si el contador puede bajar de 0
 - El número se muestra en rojo cuando es negativo
 
-## Uso de IA
-
-El código fue generado con Claude (Anthropic).
-- Prompt: "Crea una app Ionic con Angular con contador, botones +/-, reset y checkbox para negativos"
-- Error encontrado: FormsModule no importado en standalone component
-- Solución: añadir `imports: [IonicModule, CommonModule, FormsModule]` en @Component
