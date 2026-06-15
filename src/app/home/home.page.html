@@ -1,0 +1,29 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Contador</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div style="text-align: center; margin-top: 30px;">
+    <p>Contador</p>
+    <h1>{{ contador }}</h1>
+  </div>
+
+  <div style="text-align: center; margin-top: 20px;">
+    <ion-button (click)="incrementar()">+</ion-button>
+    <ion-button color="medium" (click)="decrementar()">-</ion-button>
+  </div>
+
+  <ion-item>
+    <ion-input [(ngModel)]="valorReset" type="number" placeholder="0" label="Nuevo valor" labelPlacement="floating"></ion-input>
+    <ion-button slot="end" (click)="reset()">Reset</ion-button>
+  </ion-item>
+
+  <ion-item>
+    <ion-checkbox [(ngModel)]="permitirNegativos" slot="start"></ion-checkbox>
+    <ion-label>Permitir negativos</ion-label>
+  </ion-item>
+
+</ion-content>
